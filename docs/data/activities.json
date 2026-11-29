@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-11-29T10:00:26.035036+00:00",
+  "updatedAt": "2026-11-29T18:42:55.963762+00:00",
   "totalCount": 40,
   "activities": [
+    {
+      "id": "25233514071",
+      "name": "Vitré Course à pied chill ",
+      "typeKey": "running",
+      "category": "run",
+      "startTimeLocal": "2026-11-29 10:09:38",
+      "startTimeGMT": "2026-11-29 09:09:38",
+      "durationSec": 4571,
+      "distanceMeters": 10255.4,
+      "avgHr": 124,
+      "maxHr": 142,
+      "calories": 625,
+      "elevationGain": 195.0,
+      "load": 56
+    },
     {
       "id": "25228070202",
       "name": "Vitré Course à pied",
@@ -586,21 +601,6 @@
       "calories": 353,
       "elevationGain": 34.0,
       "load": 43
-    },
-    {
-      "id": "24034836763",
-      "name": "Cancale Voile",
-      "typeKey": "other",
-      "category": "transition",
-      "startTimeLocal": "2026-08-19 09:49:03",
-      "startTimeGMT": "2026-08-19 07:49:03",
-      "durationSec": 8432,
-      "distanceMeters": 21868.0,
-      "avgHr": 91,
-      "maxHr": 124,
-      "calories": 421,
-      "elevationGain": 105.0,
-      "load": 57
     }
   ]
 }
