@@ -1,7 +1,52 @@
 {
-  "updatedAt": "2026-12-03T11:59:37.099940+00:00",
+  "updatedAt": "2026-12-04T07:48:11.245985+00:00",
   "totalCount": 40,
   "activities": [
+    {
+      "id": "25283799796",
+      "name": "Corps entier A",
+      "typeKey": "strength_training",
+      "category": "other",
+      "startTimeLocal": "2026-12-03 23:03:16",
+      "startTimeGMT": "2026-12-03 22:03:16",
+      "durationSec": 322,
+      "distanceMeters": 0.0,
+      "avgHr": 109,
+      "maxHr": 134,
+      "calories": 32,
+      "elevationGain": 0.0,
+      "load": 3
+    },
+    {
+      "id": "25281220248",
+      "name": "Vitré Course à pied sur piste",
+      "typeKey": "track_running",
+      "category": "run",
+      "startTimeLocal": "2026-12-03 18:27:40",
+      "startTimeGMT": "2026-12-03 17:27:40",
+      "durationSec": 75,
+      "distanceMeters": 390.0,
+      "avgHr": 142,
+      "maxHr": 162,
+      "calories": 14,
+      "elevationGain": 5.0,
+      "load": 1
+    },
+    {
+      "id": "25281220142",
+      "name": "Vitré Course à pied",
+      "typeKey": "running",
+      "category": "run",
+      "startTimeLocal": "2026-12-03 18:19:19",
+      "startTimeGMT": "2026-12-03 17:19:19",
+      "durationSec": 166,
+      "distanceMeters": 500.9,
+      "avgHr": 133,
+      "maxHr": 140,
+      "calories": 28,
+      "elevationGain": 2.0,
+      "load": 2
+    },
     {
       "id": "25233514071",
       "name": "Vitré Course à pied chill ",
@@ -556,51 +601,6 @@
       "calories": 0,
       "elevationGain": 0.0,
       "load": 0
-    },
-    {
-      "id": "24148082087",
-      "name": "Natation",
-      "typeKey": "swimming",
-      "category": "swim",
-      "startTimeLocal": "2026-08-28 14:50:16",
-      "startTimeGMT": "2026-08-28 12:50:16",
-      "durationSec": 20,
-      "distanceMeters": 0.0,
-      "avgHr": 100,
-      "maxHr": 104,
-      "calories": 2,
-      "elevationGain": 0.0,
-      "load": 0
-    },
-    {
-      "id": "25199033945",
-      "name": "Multisport",
-      "typeKey": "multi_sport",
-      "category": "multisport",
-      "startTimeLocal": "2026-08-28 14:50:16",
-      "startTimeGMT": "2026-08-28 12:50:16",
-      "durationSec": 26,
-      "distanceMeters": 0.0,
-      "avgHr": 0,
-      "maxHr": 104,
-      "calories": 2,
-      "elevationGain": 0.0,
-      "load": 0
-    },
-    {
-      "id": "24075695081",
-      "name": "Cancale Voile",
-      "typeKey": "other",
-      "category": "transition",
-      "startTimeLocal": "2026-08-22 16:37:05",
-      "startTimeGMT": "2026-08-22 14:37:05",
-      "durationSec": 6229,
-      "distanceMeters": 24130.0,
-      "avgHr": 96,
-      "maxHr": 141,
-      "calories": 353,
-      "elevationGain": 34.0,
-      "load": 43
     }
   ]
 }
