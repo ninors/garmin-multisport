@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-06T03:04:45.819589+00:00",
+  "updatedAt": "2026-12-06T11:58:08.207069+00:00",
   "totalCount": 40,
   "activities": [
+    {
+      "id": "25306647512",
+      "name": "Vitré Cyclisme",
+      "typeKey": "cycling",
+      "category": "bike",
+      "startTimeLocal": "2026-12-06 08:36:26",
+      "startTimeGMT": "2026-12-06 07:36:26",
+      "durationSec": 1395,
+      "distanceMeters": 7126.8,
+      "avgHr": 129,
+      "maxHr": 177,
+      "calories": 203,
+      "elevationGain": 121.0,
+      "load": 18
+    },
     {
       "id": "25283799796",
       "name": "Corps entier A",
@@ -586,21 +601,6 @@
       "calories": 343,
       "elevationGain": 43.0,
       "load": 41
-    },
-    {
-      "id": "24148183610",
-      "name": "Cyclisme",
-      "typeKey": "cycling",
-      "category": "bike",
-      "startTimeLocal": "2026-08-28 14:50:39",
-      "startTimeGMT": "2026-08-28 12:50:39",
-      "durationSec": 6,
-      "distanceMeters": 0.0,
-      "avgHr": 92,
-      "maxHr": 93,
-      "calories": 0,
-      "elevationGain": 0.0,
-      "load": 0
     }
   ]
 }
