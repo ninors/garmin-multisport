@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-11T04:15:29.065406+00:00",
+  "updatedAt": "2026-12-11T21:17:04.868452+00:00",
   "totalCount": 40,
   "activities": [
+    {
+      "id": "25366345142",
+      "name": "Nat. piscine",
+      "typeKey": "lap_swimming",
+      "category": "swim",
+      "startTimeLocal": "2026-12-11 19:35:42",
+      "startTimeGMT": "2026-12-11 18:35:42",
+      "durationSec": 5352,
+      "distanceMeters": 1700.0,
+      "avgHr": 98,
+      "maxHr": 140,
+      "calories": 397,
+      "elevationGain": 0.0,
+      "load": 39
+    },
     {
       "id": "25354649949",
       "name": "Vitré Course à pied",
@@ -586,21 +601,6 @@
       "calories": 154,
       "elevationGain": 34.0,
       "load": 16
-    },
-    {
-      "id": "24261604485",
-      "name": "Cancale Natation en eau libre",
-      "typeKey": "open_water_swimming",
-      "category": "swim",
-      "startTimeLocal": "2026-09-06 17:09:36",
-      "startTimeGMT": "2026-09-06 15:09:36",
-      "durationSec": 311,
-      "distanceMeters": 215.6,
-      "avgHr": 123,
-      "maxHr": 136,
-      "calories": 39,
-      "elevationGain": 0.0,
-      "load": 4
     }
   ]
 }
