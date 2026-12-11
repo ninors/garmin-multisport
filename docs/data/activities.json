@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-10T10:51:25.216186+00:00",
+  "updatedAt": "2026-12-11T04:15:29.065406+00:00",
   "totalCount": 40,
   "activities": [
+    {
+      "id": "25354649949",
+      "name": "Vitré Course à pied",
+      "typeKey": "running",
+      "category": "run",
+      "startTimeLocal": "2026-12-10 18:09:58",
+      "startTimeGMT": "2026-12-10 17:09:58",
+      "durationSec": 891,
+      "distanceMeters": 2818.6,
+      "avgHr": 138,
+      "maxHr": 158,
+      "calories": 162,
+      "elevationGain": 27.0,
+      "load": 13
+    },
     {
       "id": "25306647512",
       "name": "Vitré Cyclisme",
@@ -586,21 +601,6 @@
       "calories": 39,
       "elevationGain": 0.0,
       "load": 4
-    },
-    {
-      "id": "24213279851",
-      "name": "Vitré - Base",
-      "typeKey": "running",
-      "category": "run",
-      "startTimeLocal": "2026-09-02 18:08:22",
-      "startTimeGMT": "2026-09-02 16:08:22",
-      "durationSec": 2268,
-      "distanceMeters": 5463.3,
-      "avgHr": 154,
-      "maxHr": 181,
-      "calories": 343,
-      "elevationGain": 43.0,
-      "load": 41
     }
   ]
 }
