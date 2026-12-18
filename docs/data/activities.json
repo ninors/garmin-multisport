@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-18T08:40:22.338372+00:00",
+  "updatedAt": "2026-12-18T15:23:05.210644+00:00",
   "totalCount": 40,
   "activities": [
+    {
+      "id": "25432795463",
+      "name": "Vitré Course à pied sur piste",
+      "typeKey": "track_running",
+      "category": "run",
+      "startTimeLocal": "2026-12-18 10:54:21",
+      "startTimeGMT": "2026-12-18 09:54:21",
+      "durationSec": 1665,
+      "distanceMeters": 5980.0,
+      "avgHr": 140,
+      "maxHr": 175,
+      "calories": 303,
+      "elevationGain": 0.0,
+      "load": 26
+    },
     {
       "id": "25407419626",
       "name": "Nat. piscine",
@@ -586,21 +601,6 @@
       "calories": 456,
       "elevationGain": 0.0,
       "load": 56
-    },
-    {
-      "id": "24298309549",
-      "name": "Vitré - Base",
-      "typeKey": "running",
-      "category": "run",
-      "startTimeLocal": "2026-09-09 16:56:12",
-      "startTimeGMT": "2026-09-09 14:56:12",
-      "durationSec": 1906,
-      "distanceMeters": 6223.3,
-      "avgHr": 162,
-      "maxHr": 191,
-      "calories": 350,
-      "elevationGain": 61.0,
-      "load": 37
     }
   ]
 }
