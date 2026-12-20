@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-20T16:13:21.669618+00:00",
+  "updatedAt": "2026-12-20T20:09:14.205213+00:00",
   "totalCount": 40,
   "activities": [
+    {
+      "id": "25455855816",
+      "name": "Buenavista del Norte Marche à pied",
+      "typeKey": "walking",
+      "category": "walk",
+      "startTimeLocal": "2026-12-20 13:04:54",
+      "startTimeGMT": "2026-12-20 13:04:54",
+      "durationSec": 13872,
+      "distanceMeters": 11066.2,
+      "avgHr": 100,
+      "maxHr": 148,
+      "calories": 980,
+      "elevationGain": 771.0,
+      "load": 106
+    },
     {
       "id": "25447586874",
       "name": "La Guancha Marche à pied",
@@ -586,21 +601,6 @@
       "calories": 337,
       "elevationGain": 62.0,
       "load": 36
-    },
-    {
-      "id": "24343944210",
-      "name": "Vitré Cyclisme",
-      "typeKey": "cycling",
-      "category": "bike",
-      "startTimeLocal": "2026-09-13 08:18:52",
-      "startTimeGMT": "2026-09-13 06:18:52",
-      "durationSec": 10012,
-      "distanceMeters": 50971.3,
-      "avgHr": 131,
-      "maxHr": 177,
-      "calories": 1060,
-      "elevationGain": 645.0,
-      "load": 136
     }
   ]
 }
