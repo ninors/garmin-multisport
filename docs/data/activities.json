@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-21T09:45:52.695765+00:00",
+  "updatedAt": "2026-12-21T19:42:48.431763+00:00",
   "totalCount": 40,
   "activities": [
+    {
+      "id": "25465363265",
+      "name": "La Guancha Marche à pied",
+      "typeKey": "walking",
+      "category": "walk",
+      "startTimeLocal": "2026-12-21 16:49:55",
+      "startTimeGMT": "2026-12-21 16:49:55",
+      "durationSec": 2923,
+      "distanceMeters": 2506.1,
+      "avgHr": 99,
+      "maxHr": 134,
+      "calories": 211,
+      "elevationGain": 110.0,
+      "load": 22
+    },
+    {
+      "id": "25465362817",
+      "name": "Puerto de la Cruz Marche à pied",
+      "typeKey": "walking",
+      "category": "walk",
+      "startTimeLocal": "2026-12-21 11:51:43",
+      "startTimeGMT": "2026-12-21 11:51:43",
+      "durationSec": 8284,
+      "distanceMeters": 5184.8,
+      "avgHr": 81,
+      "maxHr": 115,
+      "calories": 367,
+      "elevationGain": 73.0,
+      "load": 56
+    },
     {
       "id": "25455855816",
       "name": "Buenavista del Norte Marche à pied",
@@ -571,36 +601,6 @@
       "calories": 91,
       "elevationGain": 0.0,
       "load": 9
-    },
-    {
-      "id": "24412040348",
-      "name": "Nat. piscine",
-      "typeKey": "lap_swimming",
-      "category": "swim",
-      "startTimeLocal": "2026-09-18 19:28:48",
-      "startTimeGMT": "2026-09-18 17:28:48",
-      "durationSec": 5040,
-      "distanceMeters": 1875.0,
-      "avgHr": 130,
-      "maxHr": 184,
-      "calories": 524,
-      "elevationGain": 0.0,
-      "load": 68
-    },
-    {
-      "id": "24398261386",
-      "name": "Vitré - Base",
-      "typeKey": "running",
-      "category": "run",
-      "startTimeLocal": "2026-09-17 18:14:01",
-      "startTimeGMT": "2026-09-17 16:14:01",
-      "durationSec": 1791,
-      "distanceMeters": 5835.6,
-      "avgHr": 166,
-      "maxHr": 185,
-      "calories": 337,
-      "elevationGain": 62.0,
-      "load": 36
     }
   ]
 }
