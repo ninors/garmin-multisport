@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T21:32:42.436542+00:00",
+  "updatedAt": "2026-12-23T01:47:10.998874+00:00",
   "totalCount": 40,
   "activities": [
     {
@@ -33,21 +33,6 @@
       "load": 22
     },
     {
-      "id": "25466228737",
-      "name": "Puerto de la Cruz Multisport",
-      "typeKey": "multi_sport",
-      "category": "multisport",
-      "startTimeLocal": "2026-12-21 11:51:43",
-      "startTimeGMT": "2026-12-21 11:51:43",
-      "durationSec": 11207,
-      "distanceMeters": 7690.9,
-      "avgHr": 85,
-      "maxHr": 134,
-      "calories": 578,
-      "elevationGain": 893.3,
-      "load": 75
-    },
-    {
       "id": "25465362817",
       "name": "Puerto de la Cruz Marche à pied",
       "typeKey": "walking",
@@ -61,6 +46,21 @@
       "calories": 367,
       "elevationGain": 73.0,
       "load": 56
+    },
+    {
+      "id": "25466228737",
+      "name": "Puerto de la Cruz Multisport",
+      "typeKey": "multi_sport",
+      "category": "multisport",
+      "startTimeLocal": "2026-12-21 11:51:43",
+      "startTimeGMT": "2026-12-21 11:51:43",
+      "durationSec": 11207,
+      "distanceMeters": 7690.9,
+      "avgHr": 85,
+      "maxHr": 134,
+      "calories": 578,
+      "elevationGain": 893.3,
+      "load": 75
     },
     {
       "id": "25455855816",
