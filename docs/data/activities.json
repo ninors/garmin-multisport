@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-24T07:55:54.186619+00:00",
+  "updatedAt": "2026-12-24T15:33:29.200566+00:00",
   "totalCount": 40,
   "activities": [
+    {
+      "id": "25491483318",
+      "name": "Petite course matinale pour découvrir le paysage ",
+      "typeKey": "trail_running",
+      "category": "run",
+      "startTimeLocal": "2026-12-24 09:59:30",
+      "startTimeGMT": "2026-12-24 09:59:30",
+      "durationSec": 749,
+      "distanceMeters": 1952.1,
+      "avgHr": 133,
+      "maxHr": 147,
+      "calories": 124,
+      "elevationGain": 80.0,
+      "load": 10
+    },
     {
       "id": "25487128651",
       "name": "La Orotava Marche à pied",
@@ -586,21 +601,6 @@
       "calories": 163,
       "elevationGain": 37.0,
       "load": 14
-    },
-    {
-      "id": "25045347765",
-      "name": "Course chill avec papa ",
-      "typeKey": "cycling",
-      "category": "bike",
-      "startTimeLocal": "2026-11-11 16:53:08",
-      "startTimeGMT": "2026-11-11 15:53:08",
-      "durationSec": 2729,
-      "distanceMeters": 10819.3,
-      "avgHr": 143,
-      "maxHr": 185,
-      "calories": 436,
-      "elevationGain": 187.0,
-      "load": 43
     }
   ]
 }
