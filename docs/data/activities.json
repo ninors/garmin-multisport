@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-26T13:48:26.780381+00:00",
+  "updatedAt": "2026-12-26T18:41:35.907990+00:00",
   "totalCount": 40,
   "activities": [
+    {
+      "id": "25512741669",
+      "name": "San Cristóbal de la Laguna Marche à pied",
+      "typeKey": "walking",
+      "category": "walk",
+      "startTimeLocal": "2026-12-26 13:02:51",
+      "startTimeGMT": "2026-12-26 13:02:51",
+      "durationSec": 7753,
+      "distanceMeters": 8045.1,
+      "avgHr": 109,
+      "maxHr": 138,
+      "calories": 612,
+      "elevationGain": 341.0,
+      "load": 73
+    },
     {
       "id": "25503966349",
       "name": "San Cristóbal de la Laguna Marche à pied",
@@ -586,21 +601,6 @@
       "calories": 1,
       "elevationGain": 0.0,
       "load": 0
-    },
-    {
-      "id": "25078672937",
-      "name": "Nat. piscine",
-      "typeKey": "lap_swimming",
-      "category": "swim",
-      "startTimeLocal": "2026-11-14 15:20:36",
-      "startTimeGMT": "2026-11-14 14:20:36",
-      "durationSec": 4216,
-      "distanceMeters": 1975.0,
-      "avgHr": 118,
-      "maxHr": 158,
-      "calories": 470,
-      "elevationGain": 0.0,
-      "load": 47
     }
   ]
 }
