@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-27T15:36:12.498008+00:00",
+  "updatedAt": "2026-12-28T16:15:15.388943+00:00",
   "totalCount": 40,
   "activities": [
+    {
+      "id": "25532760718",
+      "name": "Tegueste Marche à pied",
+      "typeKey": "walking",
+      "category": "walk",
+      "startTimeLocal": "2026-12-28 11:39:21",
+      "startTimeGMT": "2026-12-28 11:39:21",
+      "durationSec": 6660,
+      "distanceMeters": 9770.0,
+      "avgHr": 95,
+      "maxHr": 127,
+      "calories": 485,
+      "elevationGain": 256.0,
+      "load": 45
+    },
+    {
+      "id": "25524851894",
+      "name": "Arafo Marche à pied",
+      "typeKey": "walking",
+      "category": "walk",
+      "startTimeLocal": "2026-12-27 15:19:00",
+      "startTimeGMT": "2026-12-27 15:19:00",
+      "durationSec": 6860,
+      "distanceMeters": 7025.0,
+      "avgHr": 106,
+      "maxHr": 152,
+      "calories": 563,
+      "elevationGain": 472.0,
+      "load": 60
+    },
     {
       "id": "25515190292",
       "name": "San Cristóbal de la Laguna Marche à pied",
@@ -138,21 +168,6 @@
       "load": 22
     },
     {
-      "id": "25466228737",
-      "name": "Puerto de la Cruz Multisport",
-      "typeKey": "multi_sport",
-      "category": "multisport",
-      "startTimeLocal": "2026-12-21 11:51:43",
-      "startTimeGMT": "2026-12-21 11:51:43",
-      "durationSec": 11207,
-      "distanceMeters": 7690.9,
-      "avgHr": 85,
-      "maxHr": 134,
-      "calories": 578,
-      "elevationGain": 893.3,
-      "load": 75
-    },
-    {
       "id": "25465362817",
       "name": "Puerto de la Cruz Marche à pied",
       "typeKey": "walking",
@@ -166,6 +181,21 @@
       "calories": 367,
       "elevationGain": 73.0,
       "load": 56
+    },
+    {
+      "id": "25466228737",
+      "name": "Puerto de la Cruz Multisport",
+      "typeKey": "multi_sport",
+      "category": "multisport",
+      "startTimeLocal": "2026-12-21 11:51:43",
+      "startTimeGMT": "2026-12-21 11:51:43",
+      "durationSec": 11207,
+      "distanceMeters": 7690.9,
+      "avgHr": 85,
+      "maxHr": 134,
+      "calories": 578,
+      "elevationGain": 893.3,
+      "load": 75
     },
     {
       "id": "25455855816",
@@ -568,36 +598,6 @@
       "distanceMeters": 0.0,
       "avgHr": 94,
       "maxHr": 94,
-      "calories": 0,
-      "elevationGain": 0.0,
-      "load": 0
-    },
-    {
-      "id": "25471489054",
-      "name": "Natation en eau libre",
-      "typeKey": "open_water_swimming",
-      "category": "swim",
-      "startTimeLocal": "2026-11-15 21:13:17",
-      "startTimeGMT": "2026-11-15 21:13:17",
-      "durationSec": 16,
-      "distanceMeters": 0.0,
-      "avgHr": 63,
-      "maxHr": 67,
-      "calories": 0,
-      "elevationGain": 0.0,
-      "load": 0
-    },
-    {
-      "id": "25474711536",
-      "name": "Multisport",
-      "typeKey": "multi_sport",
-      "category": "multisport",
-      "startTimeLocal": "2026-11-15 21:13:17",
-      "startTimeGMT": "2026-11-15 21:13:17",
-      "durationSec": 23,
-      "distanceMeters": 0.0,
-      "avgHr": 73,
-      "maxHr": 100,
       "calories": 0,
       "elevationGain": 0.0,
       "load": 0
