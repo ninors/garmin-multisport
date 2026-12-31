@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-28T16:15:15.388943+00:00",
+  "updatedAt": "2026-12-31T19:03:28.913873+00:00",
   "totalCount": 40,
   "activities": [
+    {
+      "id": "25569634781",
+      "name": "Nat. piscine",
+      "typeKey": "lap_swimming",
+      "category": "swim",
+      "startTimeLocal": "2026-12-30 14:17:40",
+      "startTimeGMT": "2026-12-30 14:17:40",
+      "durationSec": 2422,
+      "distanceMeters": 1400.0,
+      "avgHr": 129,
+      "maxHr": 163,
+      "calories": 321,
+      "elevationGain": 0.0,
+      "load": 32
+    },
     {
       "id": "25532760718",
       "name": "Tegueste Marche à pied",
@@ -168,21 +183,6 @@
       "load": 22
     },
     {
-      "id": "25465362817",
-      "name": "Puerto de la Cruz Marche à pied",
-      "typeKey": "walking",
-      "category": "walk",
-      "startTimeLocal": "2026-12-21 11:51:43",
-      "startTimeGMT": "2026-12-21 11:51:43",
-      "durationSec": 8284,
-      "distanceMeters": 5184.8,
-      "avgHr": 81,
-      "maxHr": 115,
-      "calories": 367,
-      "elevationGain": 73.0,
-      "load": 56
-    },
-    {
       "id": "25466228737",
       "name": "Puerto de la Cruz Multisport",
       "typeKey": "multi_sport",
@@ -196,6 +196,21 @@
       "calories": 578,
       "elevationGain": 893.3,
       "load": 75
+    },
+    {
+      "id": "25465362817",
+      "name": "Puerto de la Cruz Marche à pied",
+      "typeKey": "walking",
+      "category": "walk",
+      "startTimeLocal": "2026-12-21 11:51:43",
+      "startTimeGMT": "2026-12-21 11:51:43",
+      "durationSec": 8284,
+      "distanceMeters": 5184.8,
+      "avgHr": 81,
+      "maxHr": 115,
+      "calories": 367,
+      "elevationGain": 73.0,
+      "load": 56
     },
     {
       "id": "25455855816",
@@ -583,21 +598,6 @@
       "distanceMeters": 0.0,
       "avgHr": 100,
       "maxHr": 100,
-      "calories": 0,
-      "elevationGain": 0.0,
-      "load": 0
-    },
-    {
-      "id": "25471488557",
-      "name": "Cyclisme sur route",
-      "typeKey": "road_biking",
-      "category": "bike",
-      "startTimeLocal": "2026-11-15 21:13:39",
-      "startTimeGMT": "2026-11-15 21:13:39",
-      "durationSec": 4,
-      "distanceMeters": 0.0,
-      "avgHr": 94,
-      "maxHr": 94,
       "calories": 0,
       "elevationGain": 0.0,
       "load": 0
